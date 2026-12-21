@@ -1,0 +1,79 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa Claus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <svg viewBox="0 0 635 635" class="santa">
+
+            <!-- Santa Hat -->
+            <path class="hat"
+                d="M266 270 L283 143
+                Q355 155 382 215
+                Q394 244 393 282 Z"/>
+
+            <!-- Hat Pom Pom -->
+            <circle cx="271" cy="142" r="15" class="white"/>
+
+            <!-- Santa Face -->
+            <ellipse cx="313" cy="365" rx="94" ry="95"
+                class="skin"/>
+
+            <!-- Santa Beard -->
+            <path class="beard"
+                d="M224 305
+                Q250 295 271 310
+                Q313 290 354 310
+                Q391 295 406 330
+                Q428 395 377 450
+                L290 500
+                L239 435
+                Q202 380 224 305 Z"/>
+
+            <!-- Face -->
+            <ellipse cx="317" cy="333" rx="66" ry="31"
+                class="skin"/>
+
+            <!-- Hat White Band -->
+            <rect x="238" y="273" width="174" height="44"
+                rx="18" class="white"
+                transform="rotate(8 325 295)"/>
+
+            <!-- Left Eye -->
+            <path d="M280 329 Q291 315 303 329"
+                class="eye"/>
+
+            <!-- Right Eye -->
+            <path d="M330 337 Q342 324 355 339"
+                class="eye"/>
+
+            <!-- Nose -->
+            <ellipse cx="319" cy="360" rx="13" ry="9"
+                class="nose"/>
+
+            <!-- Smile -->
+            <path d="M292 373 Q310 376 328 376
+                Q325 396 310 392
+                Q297 388 292 373 Z"
+                class="mouth"/>
+
+        </svg>
+
+        <h2 id="message"></h2>
+
+        <button onclick="sayHello()">Click Santa!</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

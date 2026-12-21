@@ -1,0 +1,79 @@
+
+/* Page Background */
+body {
+    margin: 0;
+    background-color: #566E96;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Santa Drawing */
+.santa {
+    width: 100%;
+    max-width: 635px;
+    height: auto;
+}
+
+/* Santa Colors */
+.hat {
+    fill: #FF5964;
+}
+
+.white {
+    fill: white;
+}
+
+.skin {
+    fill: #FFD0B5;
+}
+
+.beard {
+    fill: white;
+}
+
+.eye {
+    fill: none;
+    stroke: black;
+    stroke-width: 5;
+    stroke-linecap: round;
+}
+
+.nose {
+    fill: #F7B99D;
+}
+
+.mouth {
+    fill: #444444;
+}
+
+/* Button */
+button {
+    background-color: white;
+    color: #566E96;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #FF5964;
+    color: white;
+}
+
+/* Greeting */
+h2 {
+    color: white;
+    font-size: 22px;
+}
